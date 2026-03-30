@@ -1,0 +1,738 @@
+{
+  "products": [
+    {
+      "sku": "MX67-HW",
+      "family": "MX",
+      "model": "MX67",
+      "description": "Meraki MX67 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX67-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "450 Mbps",
+        "vpnThroughput": "200 Mbps",
+        "recommendedVpnTunnels": 50,
+        "maxVpnTunnels": 50,
+        "wanPorts": 2,
+        "lanPorts": 5,
+        "poe": false,
+        "formFactor": "desktop"
+      }
+    },
+    {
+      "sku": "MX68-HW",
+      "family": "MX",
+      "model": "MX68",
+      "description": "Meraki MX68 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX68-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "450 Mbps",
+        "vpnThroughput": "200 Mbps",
+        "recommendedVpnTunnels": 50,
+        "maxVpnTunnels": 50,
+        "wanPorts": 2,
+        "lanPorts": 10,
+        "poe": true,
+        "poeBudget": "30W",
+        "formFactor": "desktop"
+      }
+    },
+    {
+      "sku": "MX75-HW",
+      "family": "MX",
+      "model": "MX75",
+      "description": "Meraki MX75 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX75-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "1.5 Gbps",
+        "vpnThroughput": "500 Mbps",
+        "recommendedVpnTunnels": 250,
+        "maxVpnTunnels": 500,
+        "wanPorts": 2,
+        "lanPorts": 10,
+        "poe": true,
+        "poeBudget": "120W",
+        "sfpPorts": 2,
+        "formFactor": "1U"
+      }
+    },
+    {
+      "sku": "MX85-HW",
+      "family": "MX",
+      "model": "MX85",
+      "description": "Meraki MX85 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX85-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "2 Gbps",
+        "vpnThroughput": "1 Gbps",
+        "recommendedVpnTunnels": 500,
+        "maxVpnTunnels": 500,
+        "wanPorts": 2,
+        "lanPorts": 12,
+        "poe": true,
+        "poeBudget": "120W",
+        "sfpPorts": 4,
+        "formFactor": "1U"
+      }
+    },
+    {
+      "sku": "MX95-HW",
+      "family": "MX",
+      "model": "MX95",
+      "description": "Meraki MX95 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX95-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "3 Gbps",
+        "vpnThroughput": "1.5 Gbps",
+        "recommendedVpnTunnels": 1000,
+        "maxVpnTunnels": 1000,
+        "wanPorts": 2,
+        "sfpPlusPorts": 8,
+        "formFactor": "1U"
+      }
+    },
+    {
+      "sku": "MX105-HW",
+      "family": "MX",
+      "model": "MX105",
+      "description": "Meraki MX105 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX105-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "6 Gbps",
+        "vpnThroughput": "3 Gbps",
+        "recommendedVpnTunnels": 1000,
+        "maxVpnTunnels": 1000,
+        "wanPorts": 2,
+        "sfpPlusPorts": 8,
+        "formFactor": "1U"
+      }
+    },
+    {
+      "sku": "MX250-HW",
+      "family": "MX",
+      "model": "MX250",
+      "description": "Meraki MX250 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX250-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "10 Gbps",
+        "vpnThroughput": "5 Gbps",
+        "recommendedVpnTunnels": 2000,
+        "maxVpnTunnels": 5000,
+        "sfpPlusPorts": 8,
+        "sfp28Ports": 4,
+        "formFactor": "2U"
+      }
+    },
+    {
+      "sku": "MX450-HW",
+      "family": "MX",
+      "model": "MX450",
+      "description": "Meraki MX450 Security Appliance",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MX450-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "statefulFirewallThroughput": "20 Gbps",
+        "vpnThroughput": "9 Gbps",
+        "recommendedVpnTunnels": 10000,
+        "maxVpnTunnels": 10000,
+        "sfpPlusPorts": 8,
+        "sfp28Ports": 8,
+        "formFactor": "2U"
+      }
+    },
+    {
+      "sku": "MS120-8-HW",
+      "family": "MS",
+      "model": "MS120-8",
+      "description": "Meraki MS120-8 Access Switch 8x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-8-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 8,
+        "sfpPorts": 2,
+        "poe": false,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS120-8FP-HW",
+      "family": "MS",
+      "model": "MS120-8FP",
+      "description": "Meraki MS120-8FP Access Switch 8x1G PoE+",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-8FP-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 8,
+        "sfpPorts": 2,
+        "poe": true,
+        "poeBudget": 124,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS120-24-HW",
+      "family": "MS",
+      "model": "MS120-24",
+      "description": "Meraki MS120-24 Access Switch 24x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-24-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPorts": 4,
+        "poe": false,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS120-24P-HW",
+      "family": "MS",
+      "model": "MS120-24P",
+      "description": "Meraki MS120-24P Access Switch 24x1G PoE+",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-24P-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPorts": 4,
+        "poe": true,
+        "poeBudget": 370,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS120-48-HW",
+      "family": "MS",
+      "model": "MS120-48",
+      "description": "Meraki MS120-48 Access Switch 48x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-48-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPorts": 4,
+        "poe": false,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS120-48FP-HW",
+      "family": "MS",
+      "model": "MS120-48FP",
+      "description": "Meraki MS120-48FP Access Switch 48x1G PoE+",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS120-48FP-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPorts": 4,
+        "poe": true,
+        "poeBudget": 740,
+        "stackable": false,
+        "series": "MS120"
+      }
+    },
+    {
+      "sku": "MS130-8-HW",
+      "family": "MS",
+      "model": "MS130-8",
+      "description": "Meraki MS130-8 Access Switch 8x1G (next-gen)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS130-8-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 8,
+        "sfpPorts": 2,
+        "poe": false,
+        "stackable": false,
+        "series": "MS130"
+      }
+    },
+    {
+      "sku": "MS130-24-HW",
+      "family": "MS",
+      "model": "MS130-24",
+      "description": "Meraki MS130-24 Access Switch 24x1G (next-gen)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS130-24-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPorts": 4,
+        "poe": false,
+        "stackable": false,
+        "series": "MS130"
+      }
+    },
+    {
+      "sku": "MS130-24P-HW",
+      "family": "MS",
+      "model": "MS130-24P",
+      "description": "Meraki MS130-24P Access Switch 24x1G PoE+ (next-gen)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS130-24P-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPorts": 4,
+        "poe": true,
+        "poeBudget": 370,
+        "stackable": false,
+        "series": "MS130"
+      }
+    },
+    {
+      "sku": "MS130-48-HW",
+      "family": "MS",
+      "model": "MS130-48",
+      "description": "Meraki MS130-48 Access Switch 48x1G (next-gen)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS130-48-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPorts": 4,
+        "poe": false,
+        "stackable": false,
+        "series": "MS130"
+      }
+    },
+    {
+      "sku": "MS250-24-HW",
+      "family": "MS",
+      "model": "MS250-24",
+      "description": "Meraki MS250-24 Aggregation Switch 24x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS250-24-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPlusPorts": 4,
+        "poe": false,
+        "stackable": true,
+        "maxStackSize": 4,
+        "series": "MS250"
+      }
+    },
+    {
+      "sku": "MS250-48-HW",
+      "family": "MS",
+      "model": "MS250-48",
+      "description": "Meraki MS250-48 Aggregation Switch 48x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS250-48-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPlusPorts": 4,
+        "poe": false,
+        "stackable": true,
+        "maxStackSize": 4,
+        "series": "MS250"
+      }
+    },
+    {
+      "sku": "MS350-24-HW",
+      "family": "MS",
+      "model": "MS350-24",
+      "description": "Meraki MS350-24 Aggregation Switch 24x1G",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS350-24-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPlusPorts": 4,
+        "poe": false,
+        "stackable": true,
+        "maxStackSize": 8,
+        "series": "MS350"
+      }
+    },
+    {
+      "sku": "MS350-48FP-HW",
+      "family": "MS",
+      "model": "MS350-48FP",
+      "description": "Meraki MS350-48FP Aggregation Switch 48x1G PoE+",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS350-48FP-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPlusPorts": 4,
+        "poe": true,
+        "poeBudget": 740,
+        "stackable": true,
+        "maxStackSize": 8,
+        "series": "MS350"
+      }
+    },
+    {
+      "sku": "MS390-24-HW",
+      "family": "MS",
+      "model": "MS390-24",
+      "description": "Meraki MS390-24 Core Switch 24x1G mGig",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS390-24-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 24,
+        "sfpPlusPorts": 8,
+        "poe": false,
+        "stackable": true,
+        "maxStackSize": 8,
+        "series": "MS390"
+      }
+    },
+    {
+      "sku": "MS390-48-HW",
+      "family": "MS",
+      "model": "MS390-48",
+      "description": "Meraki MS390-48 Core Switch 48x1G mGig",
+      "licenseRequired": true,
+      "skuPattern": "LIC-MS390-48-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "ports1G": 48,
+        "sfpPlusPorts": 8,
+        "poe": false,
+        "stackable": true,
+        "maxStackSize": 8,
+        "series": "MS390"
+      }
+    },
+    {
+      "sku": "MR28-HW",
+      "family": "MR",
+      "model": "MR28",
+      "description": "Meraki MR28 Wi-Fi 6 Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6",
+        "bands": ["2.4GHz", "5GHz"],
+        "maxDataRate": "1.77 Gbps",
+        "spatialStreams": "2x2 MIMO",
+        "poeRequired": "802.3af",
+        "uplinkSpeed": "1G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "MR36-HW",
+      "family": "MR",
+      "model": "MR36",
+      "description": "Meraki MR36 Wi-Fi 6 Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6",
+        "bands": ["2.4GHz", "5GHz"],
+        "maxDataRate": "3.5 Gbps",
+        "spatialStreams": "2x2 MIMO",
+        "poeRequired": "802.3af",
+        "uplinkSpeed": "1G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "MR44-HW",
+      "family": "MR",
+      "model": "MR44",
+      "description": "Meraki MR44 Wi-Fi 6 Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6",
+        "bands": ["2.4GHz", "5GHz"],
+        "maxDataRate": "3.5 Gbps",
+        "spatialStreams": "4x4 MIMO",
+        "poeRequired": "802.3at",
+        "uplinkSpeed": "1G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "MR46-HW",
+      "family": "MR",
+      "model": "MR46",
+      "description": "Meraki MR46 Wi-Fi 6 Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6",
+        "bands": ["2.4GHz", "5GHz"],
+        "maxDataRate": "5.4 Gbps",
+        "spatialStreams": "4x4 MIMO",
+        "poeRequired": "802.3at",
+        "uplinkSpeed": "2.5G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "MR56-HW",
+      "family": "MR",
+      "model": "MR56",
+      "description": "Meraki MR56 Wi-Fi 6 Tri-Band Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6",
+        "bands": ["2.4GHz", "5GHz", "5GHz"],
+        "maxDataRate": "5.9 Gbps",
+        "spatialStreams": "8x8 MIMO",
+        "poeRequired": "802.3bt",
+        "uplinkSpeed": "5G",
+        "placement": "indoor",
+        "useCase": "high-density"
+      }
+    },
+    {
+      "sku": "MR57-HW",
+      "family": "MR",
+      "model": "MR57",
+      "description": "Meraki MR57 Wi-Fi 6E Tri-Band Indoor AP",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6E",
+        "bands": ["2.4GHz", "5GHz", "6GHz"],
+        "maxDataRate": "7.8 Gbps",
+        "spatialStreams": "4x4 MIMO",
+        "poeRequired": "802.3bt",
+        "uplinkSpeed": "2.5G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "CW9164I-HW",
+      "family": "MR",
+      "model": "CW9164I",
+      "description": "Cisco Catalyst CW9164I Wi-Fi 6E Indoor AP (Meraki managed)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 6E",
+        "bands": ["2.4GHz", "5GHz", "6GHz"],
+        "maxDataRate": "9.6 Gbps",
+        "spatialStreams": "4x4 MIMO",
+        "poeRequired": "802.3bt",
+        "uplinkSpeed": "2.5G",
+        "placement": "indoor"
+      }
+    },
+    {
+      "sku": "CW9166I-HW",
+      "family": "MR",
+      "model": "CW9166I",
+      "description": "Cisco Catalyst CW9166I Wi-Fi 7 Indoor AP (Meraki managed)",
+      "licenseRequired": true,
+      "skuPattern": "LIC-ENT-{{TERM}}",
+      "licenseTiers": ["ENT"],
+      "terms": [1, 3, 5, 7, 10],
+      "specs": {
+        "wifiGeneration": "Wi-Fi 7",
+        "bands": ["2.4GHz", "5GHz", "6GHz"],
+        "maxDataRate": "11.5 Gbps",
+        "spatialStreams": "4x4 MIMO",
+        "poeRequired": "802.3bt",
+        "uplinkSpeed": "2.5G",
+        "placement": "indoor"
+      }
+    }
+  ],
+  "designRules": [
+    {
+      "id": "mx-throughput-warning",
+      "severity": "warning",
+      "appliesTo": ["MX"],
+      "description": "Warn when aggregate WAN traffic approaches device throughput",
+      "field": "statefulFirewallThroughput",
+      "comparison": "aggregate-exceeds-80pct",
+      "message": "{{deviceName}} throughput is {{statefulFirewallThroughput}} — design aggregate is {{aggregateTraffic}}"
+    },
+    {
+      "id": "mx-vpn-tunnel-warning",
+      "severity": "warning",
+      "appliesTo": ["MX"],
+      "description": "Warn when VPN tunnel count approaches recommended max",
+      "field": "recommendedVpnTunnels",
+      "comparison": "count-exceeds",
+      "message": "{{deviceName}} recommended max is {{recommendedVpnTunnels}} tunnels — design has {{tunnelCount}}"
+    },
+    {
+      "id": "mx-vpn-tunnel-error",
+      "severity": "error",
+      "appliesTo": ["MX"],
+      "description": "Error when VPN tunnel count exceeds hard limit",
+      "field": "maxVpnTunnels",
+      "comparison": "count-exceeds",
+      "message": "{{deviceName}} hard limit is {{maxVpnTunnels}} tunnels — design has {{tunnelCount}}"
+    },
+    {
+      "id": "ms-stack-limit",
+      "severity": "error",
+      "appliesTo": ["MS"],
+      "description": "Switch stack exceeds maximum members",
+      "field": "maxStackSize",
+      "comparison": "stack-size-exceeds",
+      "message": "Switch stack has {{stackSize}} members — maximum is {{maxStackSize}}"
+    },
+    {
+      "id": "ms-stack-mixed-series",
+      "severity": "error",
+      "appliesTo": ["MS"],
+      "description": "Mixed-series switches cannot be stacked",
+      "comparison": "stack-mixed-series",
+      "message": "Cannot stack {{series1}} with {{series2}} — only like-series models can be stacked"
+    },
+    {
+      "id": "ms-poe-budget-exceeded",
+      "severity": "warning",
+      "appliesTo": ["MS"],
+      "description": "PoE load exceeds switch budget",
+      "field": "poeBudget",
+      "comparison": "poe-load-exceeds",
+      "message": "{{deviceName}} PoE budget is {{poeBudget}}W — connected load is {{connectedLoad}}W"
+    },
+    {
+      "id": "mr-poe-mismatch",
+      "severity": "error",
+      "appliesTo": ["MR"],
+      "description": "AP PoE standard does not match switch port capability",
+      "field": "poeRequired",
+      "comparison": "poe-standard-mismatch",
+      "message": "{{apName}} requires {{poeRequired}} — connected port provides {{poeProvided}}"
+    },
+    {
+      "id": "mr-uplink-bottleneck",
+      "severity": "warning",
+      "appliesTo": ["MR"],
+      "description": "AP uplink speed exceeds switch port speed",
+      "comparison": "uplink-speed-mismatch",
+      "message": "{{apName}} supports {{apUplink}} uplink but connected to 1G port — throughput limited"
+    },
+    {
+      "id": "meraki-license-required",
+      "severity": "error",
+      "appliesTo": ["MX", "MS", "MR"],
+      "description": "All Meraki devices require a license",
+      "comparison": "license-present",
+      "message": "{{deviceName}} requires an Enterprise license — none found in design"
+    }
+  ],
+  "compatibility": [
+    {
+      "id": "ms120-not-stackable",
+      "device": "MS120",
+      "incompatibleWith": ["stacking"],
+      "description": "MS120 series is not stackable"
+    },
+    {
+      "id": "ms130-not-stackable",
+      "device": "MS130",
+      "incompatibleWith": ["stacking"],
+      "description": "MS130 series is not stackable"
+    },
+    {
+      "id": "ms250-stack-same-series",
+      "device": "MS250",
+      "incompatibleWith": ["MS350", "MS390", "MS410", "MS425", "MS450"],
+      "description": "MS250 can only stack with other MS250 models"
+    },
+    {
+      "id": "ms350-stack-same-series",
+      "device": "MS350",
+      "incompatibleWith": ["MS250", "MS390", "MS410", "MS425", "MS450"],
+      "description": "MS350 can only stack with other MS350 models"
+    },
+    {
+      "id": "mr28-poe-af",
+      "device": "MR28",
+      "requires": "802.3af",
+      "description": "MR28 requires 802.3af PoE minimum"
+    },
+    {
+      "id": "mr44-poe-at",
+      "device": "MR44",
+      "requires": "802.3at",
+      "description": "MR44 requires 802.3at PoE+"
+    },
+    {
+      "id": "mr56-poe-bt",
+      "device": "MR56",
+      "requires": "802.3bt",
+      "description": "MR56 requires 802.3bt PoE++ (90W)"
+    },
+    {
+      "id": "mr57-poe-bt",
+      "device": "MR57",
+      "requires": "802.3bt",
+      "description": "MR57 requires 802.3bt PoE++ (90W)"
+    }
+  ],
+  "accessories": [
+    { "sku": "MA-PWR-640WAC",   "family": "MS", "model": "MA-PWR-640WAC",   "description": "640W AC Power Supply", "licenseRequired": false, "specs": { "type": "power-supply", "watts": 640 } },
+    { "sku": "MA-PWR-1025WAC",  "family": "MS", "model": "MA-PWR-1025WAC",  "description": "1025W AC Power Supply (PoE models)", "licenseRequired": false, "specs": { "type": "power-supply", "watts": 1025 } },
+    { "sku": "MA-CBL-40G-50CM", "family": "MS", "model": "MA-CBL-40G-50CM", "description": "40G Stacking Cable 0.5m", "licenseRequired": false, "specs": { "type": "stacking-cable", "speed": "40G", "length": "0.5m" } },
+    { "sku": "MA-CBL-40G-1M",   "family": "MS", "model": "MA-CBL-40G-1M",   "description": "40G Stacking Cable 1m", "licenseRequired": false, "specs": { "type": "stacking-cable", "speed": "40G", "length": "1m" } },
+    { "sku": "MA-CBL-40G-3M",   "family": "MS", "model": "MA-CBL-40G-3M",   "description": "40G Stacking Cable 3m", "licenseRequired": false, "specs": { "type": "stacking-cable", "speed": "40G", "length": "3m" } }
+  ]
+}

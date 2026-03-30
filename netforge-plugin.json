@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "vendor": "cisco-meraki",
+  "displayName": "Cisco Meraki",
+  "version": "1.0.0",
+  "description": "Full Meraki MX (Security/SD-WAN), MS (Switching), MR/CW (Wireless) catalog with design constraints and commercial model",
+  "author": "NetForge Community",
+  "license": "MIT",
+  "families": ["MX", "MS", "MR"],
+  "entry": "connector.json"
+}
